@@ -20,6 +20,7 @@
 
 ### Personal Tool Projects
 - [Study-Compass](https://github.com/TangBeiYang/study-compass)
+- [day-enough](https://github.com/TangBeiYang/day-enough)
 
 ## GitHub Statistics
 
